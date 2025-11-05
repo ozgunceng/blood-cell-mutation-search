@@ -15,17 +15,37 @@ The pipeline can be adapted to gene expression data, cell morphology descriptors
 ---
 
 ## Pipeline Structure
++-----------------------------+
+|  Dataset Loading            |
+|  & Preprocessing            |
++-------------+---------------+
+              |
+              v
++-----------------------------+
+|  Feature Extraction         |
++-------------+---------------+
+              |
+              v
++-----------------------------+
+|  Train/Test Split           |
++-------------+---------------+
+              |
+              v
++-----------------------------+
+|  Model Training (Classifier)|
++-------------+---------------+
+              |
+              v
++-----------------------------+
+|  Evaluation & Metrics       |
++-------------+---------------+
+              |
+              v
++-----------------------------+
+|  Mutation Prediction         |
+|  on New Samples              |
++-----------------------------+
 
-```mermaid
-flowchart TD
-    A[Dataset Loading & Preprocessing] --> B[Feature Extraction]
-    B --> C[Train/Test Split]
-    C --> D[Model Training (Classifier)]
-    D --> E[Evaluation & Metrics]
-    E --> F[Mutation Prediction on New Samples]
-```
-
----
 
 ## Methodology
 
