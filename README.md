@@ -14,38 +14,31 @@ The pipeline can be adapted to gene expression data, cell morphology descriptors
 
 ---
 
-## Pipeline Structure
-+-----------------------------+
-|  Dataset Loading            |
-|  & Preprocessing            |
-+-------------+---------------+
-              |
-              v
-+-----------------------------+
-|  Feature Extraction         |
-+-------------+---------------+
-              |
-              v
-+-----------------------------+
-|  Train/Test Split           |
-+-------------+---------------+
-              |
-              v
-+-----------------------------+
-|  Model Training (Classifier)|
-+-------------+---------------+
-              |
-              v
-+-----------------------------+
-|  Evaluation & Metrics       |
-+-------------+---------------+
-              |
-              v
-+-----------------------------+
-|  Mutation Prediction         |
-|  on New Samples              |
-+-----------------------------+
+## **Pipeline Structure**
 
+**Step 1: Dataset Loading and Preprocessing**  
+The pipeline begins by loading the biological or genomic dataset.  
+Missing values are handled, columns are standardized, and normalization is applied to prepare the data for analysis.  
+
+**Step 2: Feature Extraction**  
+From the cleaned dataset, essential biological or molecular features are extracted.  
+This can include gene expression levels, mutation flags, or specific sequence-derived features.  
+
+**Step 3: Train/Test Split**  
+The dataset is divided into training and testing subsets.  
+This ensures that the model can be evaluated on unseen data for reliable performance measurement.  
+
+**Step 4: Model Training (Classifier)**  
+A supervised machine learning model such as RandomForest, SVM, or Logistic Regression is trained using the processed features.  
+Cross-validation and hyperparameter tuning are applied to improve accuracy.  
+
+**Step 5: Evaluation and Metrics**  
+The trained model is evaluated using metrics like accuracy, F1-score, and ROC-AUC.  
+Performance is compared across different classifiers to identify the best-performing model.  
+
+**Step 6: Mutation Prediction on New Samples**  
+Finally, the trained model is used to predict mutation likelihood on new or unseen blood cell data.  
+The predictions can then be analyzed to identify potential mutation-positive samples.  
 
 ## Methodology
 
